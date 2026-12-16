@@ -112,6 +112,19 @@ git ls-files --eol             # везде lf
 Новое поведение — новый сценарий в `*_test.go`: фикстуры вывода команд через `Runner.On`/`OnFunc`,
 файлы `/proc`, `/sys`, конфиги — через `Router.Write`, сеть — `fakeNet` в тестах монитора.
 
+## Заметки проекта в Obsidian Vault (нашей базе знаний)
+
+- Vault пользователя на Windows-машине: `C:\Users\asifo\Documents\Obsidian Vault`
+  (в текущем окружении монтируется как `/mnt/c/Users/asifo/Documents/Obsidian Vault`).
+- Проектные заметки лежат в `Projects/keenetic-tools/`: главная `keenetic-tools.md`,
+  спеки фич — `Specs/Features/`, разборы и инсайты — `Инсайты/Мысли/`.
+- Там же контекст по роутеру и VPN (гид ShidlaSGC, диагностика нестабильного AWG-туннеля);
+  вне vault, рядом в `Documents/`, лежат артефакты роутера: копию init-скрипта
+  `S52awg-opkgtun0` и конфиги AmneziaWG.
+- **Заметки могут отставать**: на момент 2026-12 они описывали shell-версию проекта
+  (`ridhid/keenetic-tools`, «push в main = релиз»). Источник истины — этот репозиторий
+  и правила выше; при изменении CLI/поведения синхронизировать заметки vault с `README.md`.
+
 ## Git
 
 - Ветка по умолчанию — `main`; GitHub: `asiforis/keenetic-tools`.
